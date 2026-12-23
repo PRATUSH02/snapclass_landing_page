@@ -64,7 +64,7 @@ Follow these steps to run the landing page locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/PRATUSH02/snap_class_project_landing_page.git
+git clone https://github.com/PRATUSH02/snapclass_landing_page.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -138,5 +138,5 @@ The landing page introduces the main AI-powered attendance application.
 ---
 
 <p align="center">
-  Made with ❤️ by Pratush Midya
+  Developed with ❤️ by Pratush Midya
 </p>
